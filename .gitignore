@@ -1,0 +1,19 @@
+# Environments
+.env
+.env.local
+.env.*
+
+# Python Virtual Environments
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Node/Next.js
+node_modules/
+.next/
+out/
+build/
+
+# Mac OS
+.DS_Store
